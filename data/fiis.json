@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "refMonth": "12/2026",
     "source": "Status Invest",
     "tickerCount": 188,
@@ -16,7 +16,7 @@
   },
   "SNME11": {
     "seg": "HYB",
-    "pvp_live": 0.84,
+    "pvp_live": 0.85,
     "lastRend": 0.1,
     "lastRendDate": "15/12/2026"
   },
@@ -27,7 +27,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.74,
+    "pvp_live": 0.76,
     "lastRend": 1.0,
     "lastRendDate": "15/12/2026"
   },
@@ -82,7 +82,7 @@
   },
   "VXXV11": {
     "seg": "HYB",
-    "pvp_live": 1.61
+    "pvp_live": 1.6
   },
   "TRXF11": {
     "seg": "LJ",
@@ -98,13 +98,13 @@
   },
   "HBCR11": {
     "seg": "HYB",
-    "pvp_live": 1.18,
+    "pvp_live": 1.15,
     "lastRend": 0.65,
     "lastRendDate": "14/12/2026"
   },
   "TRXB11": {
     "seg": "HYB",
-    "pvp_live": 1.85,
+    "pvp_live": 1.87,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
@@ -116,7 +116,7 @@
     "dy": 9.4,
     "lastDiv": 0.96,
     "divDate": "2025-05-15",
-    "pvp_live": 0.82,
+    "pvp_live": 0.84,
     "lastRend": 0.8,
     "lastRendDate": "16/12/2026"
   },
@@ -128,7 +128,7 @@
     "dy": 13.1,
     "lastDiv": 1.12,
     "divDate": "2025-05-15",
-    "pvp_live": 0.99,
+    "pvp_live": 1.01,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
@@ -146,7 +146,7 @@
     "dy": 9.0,
     "lastDiv": 0.84,
     "divDate": "2025-05-20",
-    "pvp_live": 0.89,
+    "pvp_live": 0.91,
     "lastRend": 0.81,
     "lastRendDate": "15/12/2026"
   },
@@ -158,7 +158,7 @@
     "dy": 12.6,
     "lastDiv": 0.1,
     "divDate": "2025-05-20",
-    "pvp_live": 0.91,
+    "pvp_live": 0.93,
     "lastRend": 0.095,
     "lastRendDate": "30/11/2026"
   },
@@ -180,7 +180,7 @@
     "dy": 8.2,
     "lastDiv": 1.22,
     "divDate": "2025-05-15",
-    "pvp_live": 0.86,
+    "pvp_live": 0.88,
     "lastRend": 1.17,
     "lastRendDate": "30/11/2026"
   },
@@ -204,7 +204,7 @@
     "dy": 9.6,
     "lastDiv": 0.98,
     "divDate": "2025-05-15",
-    "pvp_live": 0.73,
+    "pvp_live": 0.75,
     "lastRend": 0.1,
     "lastRendDate": "01/12/2026"
   },
@@ -222,7 +222,7 @@
     "dy": 12.2,
     "lastDiv": 1.08,
     "divDate": "2025-05-15",
-    "pvp_live": 0.9,
+    "pvp_live": 0.92,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
@@ -240,7 +240,7 @@
     "dy": 13.1,
     "lastDiv": 1.08,
     "divDate": "2025-05-20",
-    "pvp_live": 0.89,
+    "pvp_live": 0.93,
     "lastRend": 0.08,
     "lastRendDate": "30/11/2026"
   },
@@ -252,7 +252,7 @@
     "dy": 14.0,
     "lastDiv": 0.1,
     "divDate": "2025-05-15",
-    "pvp_live": 0.78,
+    "pvp_live": 0.8,
     "lastRend": 0.09,
     "lastRendDate": "14/12/2026"
   },
@@ -264,7 +264,7 @@
     "dy": 8.4,
     "lastDiv": 0.78,
     "divDate": "2025-05-15",
-    "pvp_live": 0.55,
+    "pvp_live": 0.58,
     "lastRend": 0.37,
     "lastRendDate": "30/11/2026"
   },
@@ -276,7 +276,7 @@
     "dy": 10.1,
     "lastDiv": 0.86,
     "divDate": "2025-05-15",
-    "pvp_live": 0.85,
+    "pvp_live": 0.88,
     "lastRend": 0.84,
     "lastRendDate": "30/11/2026"
   },
@@ -300,7 +300,7 @@
     "dy": 7.3,
     "lastDiv": 1.06,
     "divDate": "2025-05-15",
-    "pvp_live": 0.89,
+    "pvp_live": 0.95,
     "lastRend": 1.1,
     "lastRendDate": "30/11/2026"
   },
@@ -312,7 +312,7 @@
     "dy": 11.2,
     "lastDiv": 0.92,
     "divDate": "2025-05-15",
-    "pvp_live": 0.86,
+    "pvp_live": 0.88,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
@@ -324,7 +324,7 @@
     "dy": 9.3,
     "lastDiv": 0.88,
     "divDate": "2025-05-15",
-    "pvp_live": 0.78,
+    "pvp_live": 0.8,
     "lastRend": 0.82,
     "lastRendDate": "30/11/2026"
   },
@@ -336,7 +336,7 @@
     "dy": 9.1,
     "lastDiv": 0.9,
     "divDate": "2025-05-15",
-    "pvp_live": 0.88,
+    "pvp_live": 0.91,
     "lastRend": 0.95,
     "lastRendDate": "30/11/2026"
   },
@@ -348,7 +348,7 @@
     "dy": 13.0,
     "lastDiv": 1.06,
     "divDate": "2025-05-15",
-    "pvp_live": 0.89,
+    "pvp_live": 0.92,
     "lastRend": 1.05,
     "lastRendDate": "30/11/2026"
   },
@@ -360,7 +360,7 @@
     "dy": 7.6,
     "lastDiv": 1.28,
     "divDate": "2025-05-15",
-    "pvp_live": 0.82,
+    "pvp_live": 0.85,
     "lastRend": 0.17,
     "lastRendDate": "30/11/2026"
   },
@@ -372,7 +372,7 @@
     "dy": 13.6,
     "lastDiv": 1.12,
     "divDate": "2025-05-15",
-    "pvp_live": 0.93,
+    "pvp_live": 0.95,
     "lastRend": 1.06,
     "lastRendDate": "30/11/2026"
   },
@@ -384,7 +384,7 @@
     "dy": 10.2,
     "lastDiv": 0.92,
     "divDate": "2025-05-15",
-    "pvp_live": 0.8,
+    "pvp_live": 0.81,
     "lastRend": 0.083,
     "lastRendDate": "30/11/2026"
   },
@@ -396,7 +396,7 @@
   },
   "IRIM11": {
     "seg": "CRI",
-    "pvp_live": 0.65,
+    "pvp_live": 0.67,
     "lastRend": 0.75,
     "lastRendDate": "09/12/2026"
   },
@@ -414,7 +414,7 @@
     "dy": 8.8,
     "lastDiv": 0.86,
     "divDate": "2025-05-15",
-    "pvp_live": 0.91,
+    "pvp_live": 0.92,
     "lastRend": 0.91,
     "lastRendDate": "30/11/2026"
   },
@@ -426,7 +426,7 @@
     "dy": 12.8,
     "lastDiv": 1.06,
     "divDate": "2025-05-20",
-    "pvp_live": 0.57,
+    "pvp_live": 0.58,
     "lastRend": 0.9432,
     "lastRendDate": "07/12/2026"
   },
@@ -438,7 +438,7 @@
     "dy": 11.3,
     "lastDiv": 0.78,
     "divDate": "2025-05-20",
-    "pvp_live": 0.8,
+    "pvp_live": 0.82,
     "lastRend": 0.75,
     "lastRendDate": "30/11/2026"
   },
@@ -446,13 +446,13 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.8,
+    "pvp_live": 0.84,
     "lastRend": 0.101,
     "lastRendDate": "07/12/2026"
   },
   "GALG11": {
     "seg": "HYB",
-    "pvp_live": 0.8,
+    "pvp_live": 0.81,
     "lastRend": 0.083,
     "lastRendDate": "30/11/2026"
   },
@@ -464,7 +464,7 @@
     "dy": 9.0,
     "lastDiv": 0.9,
     "divDate": "2025-05-20",
-    "pvp_live": 0.9,
+    "pvp_live": 0.91,
     "lastRend": 0.085,
     "lastRendDate": "16/12/2026"
   },
@@ -476,7 +476,7 @@
     "dy": 13.2,
     "lastDiv": 0.11,
     "divDate": "2025-05-15",
-    "pvp_live": 0.87,
+    "pvp_live": 0.93,
     "lastRend": 1.0,
     "lastRendDate": "10/12/2026"
   },
@@ -490,7 +490,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.79,
+    "pvp_live": 0.8,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
@@ -502,7 +502,7 @@
     "dy": 9.6,
     "lastDiv": 0.94,
     "divDate": "2025-05-20",
-    "pvp_live": 0.83,
+    "pvp_live": 0.84,
     "lastRend": 0.82,
     "lastRendDate": "30/11/2026"
   },
@@ -514,13 +514,13 @@
     "dy": 12.9,
     "lastDiv": 1.06,
     "divDate": "2025-05-20",
-    "pvp_live": 0.85,
+    "pvp_live": 0.87,
     "lastRend": 1.0,
     "lastRendDate": "30/11/2026"
   },
   "CVBI11": {
     "seg": "HYB",
-    "pvp_live": 0.69,
+    "pvp_live": 0.71,
     "lastRend": 1.0,
     "lastRendDate": "08/12/2026"
   },
@@ -540,7 +540,7 @@
     "dy": 11.0,
     "lastDiv": 0.96,
     "divDate": "2025-05-20",
-    "pvp_live": 0.63,
+    "pvp_live": 0.65,
     "lastRend": 0.85,
     "lastRendDate": "30/11/2026"
   },
@@ -552,7 +552,7 @@
     "dy": 7.4,
     "lastDiv": 0.98,
     "divDate": "2025-05-15",
-    "pvp_live": 0.67,
+    "pvp_live": 0.7,
     "lastRend": 0.85,
     "lastRendDate": "30/11/2026"
   },
@@ -564,7 +564,7 @@
     "dy": 9.6,
     "lastDiv": 0.72,
     "divDate": "2025-05-15",
-    "pvp_live": 0.74,
+    "pvp_live": 0.75,
     "lastRend": 0.06,
     "lastRendDate": "30/11/2026"
   },
@@ -576,7 +576,7 @@
     "dy": 8.2,
     "lastDiv": 0.7,
     "divDate": "2025-05-15",
-    "pvp_live": 0.56,
+    "pvp_live": 0.58,
     "lastRend": 0.5,
     "lastRendDate": "30/11/2026"
   },
@@ -588,7 +588,7 @@
     "dy": 10.2,
     "lastDiv": 0.8,
     "divDate": "2025-05-15",
-    "pvp_live": 0.7,
+    "pvp_live": 0.73,
     "lastRend": 0.09,
     "lastRendDate": "30/11/2026"
   },
@@ -604,19 +604,19 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.78,
+    "pvp_live": 0.8,
     "lastRend": 0.1,
     "lastRendDate": "10/12/2026"
   },
   "FEXC11": {
     "seg": "HYB",
-    "pvp_live": 0.74,
+    "pvp_live": 0.78,
     "lastRend": 0.09,
     "lastRendDate": "07/12/2026"
   },
   "RVBI11": {
     "seg": "HYB",
-    "pvp_live": 0.61,
+    "pvp_live": 0.63,
     "lastRend": 0.6,
     "lastRendDate": "08/12/2026"
   },
@@ -628,7 +628,7 @@
     "dy": 8.0,
     "lastDiv": 0.64,
     "divDate": "2025-05-15",
-    "pvp_live": 0.5,
+    "pvp_live": 0.52,
     "lastRend": 0.41,
     "lastRendDate": "07/12/2026"
   },
@@ -640,7 +640,7 @@
     "dy": 12.1,
     "lastDiv": 1.06,
     "divDate": "2025-05-15",
-    "pvp_live": 0.73,
+    "pvp_live": 0.75,
     "lastRend": 0.85,
     "lastRendDate": "30/11/2026"
   },
@@ -666,13 +666,13 @@
     "seg": "LOG",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.69,
+    "pvp_live": 0.7,
     "lastRend": 0.65,
     "lastRendDate": "30/11/2026"
   },
   "MCHY11": {
     "seg": "HYB",
-    "pvp_live": 0.68,
+    "pvp_live": 0.69,
     "lastRend": 0.1,
     "lastRendDate": "15/12/2026"
   },
@@ -680,7 +680,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.71,
+    "pvp_live": 0.72,
     "lastRend": 1.0,
     "lastRendDate": "09/12/2026"
   },
@@ -692,7 +692,7 @@
     "dy": 8.6,
     "lastDiv": 0.78,
     "divDate": "2025-05-15",
-    "pvp_live": 0.74,
+    "pvp_live": 0.75,
     "lastRend": 0.9,
     "lastRendDate": "30/11/2026"
   },
@@ -700,7 +700,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.65,
+    "pvp_live": 0.7,
     "lastRend": 0.08,
     "lastRendDate": "14/12/2026"
   },
@@ -722,7 +722,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.74,
+    "pvp_live": 0.78,
     "lastRend": 0.09,
     "lastRendDate": "07/12/2026"
   },
@@ -734,13 +734,13 @@
     "dy": 12.4,
     "lastDiv": 1.02,
     "divDate": "2025-05-15",
-    "pvp_live": 0.65,
+    "pvp_live": 0.68,
     "lastRend": 0.997,
     "lastRendDate": "10/12/2026"
   },
   "SDIL11": {
     "seg": "HYB",
-    "pvp_live": 0.56,
+    "pvp_live": 0.55,
     "lastRend": 0.44,
     "lastRendDate": "30/11/2026"
   },
@@ -757,9 +757,9 @@
     "dy": 11.2,
     "lastDiv": 1.04,
     "divDate": "2025-05-15",
-    "pvp_live": 0.36,
-    "lastRend": 0.36,
-    "lastRendDate": "23/11/2026"
+    "pvp_live": 0.35,
+    "lastRend": 0.42,
+    "lastRendDate": "21/12/2026"
   },
   "TGAR11": {
     "seg": "LOG",
@@ -769,7 +769,7 @@
     "dy": 9.8,
     "lastDiv": 0.94,
     "divDate": "2025-05-20",
-    "pvp_live": 0.26,
+    "pvp_live": 0.27,
     "lastRend": 0.48,
     "lastRendDate": "30/11/2026"
   },
@@ -781,7 +781,7 @@
     "dy": 11.6,
     "lastDiv": 0.09,
     "divDate": "2025-05-15",
-    "pvp_live": 0.45,
+    "pvp_live": 0.47,
     "lastRend": 0.055,
     "lastRendDate": "30/11/2026"
   },
@@ -801,7 +801,7 @@
     "seg": "LJ",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.51,
+    "pvp_live": 0.55,
     "lastRend": 1.05,
     "lastRendDate": "16/12/2026"
   },
@@ -813,7 +813,7 @@
     "dy": 9.2,
     "lastDiv": 0.88,
     "divDate": "2025-05-15",
-    "pvp_live": 0.67,
+    "pvp_live": 0.69,
     "lastRend": 0.92,
     "lastRendDate": "16/12/2026"
   },
@@ -821,7 +821,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.58,
+    "pvp_live": 0.6,
     "lastRend": 0.6,
     "lastRendDate": "30/11/2026"
   },
@@ -833,7 +833,7 @@
     "dy": 13.2,
     "lastDiv": 0.11,
     "divDate": "2025-05-15",
-    "pvp_live": 0.72,
+    "pvp_live": 0.74,
     "lastRend": 1.05,
     "lastRendDate": "14/12/2026"
   },
@@ -841,13 +841,13 @@
     "seg": "LJ",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.53,
+    "pvp_live": 0.57,
     "lastRend": 0.35,
     "lastRendDate": "07/12/2026"
   },
   "CCME11": {
     "seg": "HYB",
-    "pvp_live": 0.8,
+    "pvp_live": 0.81,
     "lastRend": 0.086,
     "lastRendDate": "08/12/2026"
   },
@@ -859,7 +859,7 @@
     "dy": 10.2,
     "lastDiv": 0.09,
     "divDate": "2025-05-15",
-    "pvp_live": 0.86,
+    "pvp_live": 0.87,
     "lastRend": 0.8,
     "lastRendDate": "30/11/2026"
   },
@@ -887,7 +887,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.72,
+    "pvp_live": 0.73,
     "lastRend": 0.08,
     "lastRendDate": "30/11/2026"
   },
@@ -899,7 +899,7 @@
     "dy": 7.2,
     "lastDiv": 1.16,
     "divDate": "2025-05-15",
-    "pvp_live": 0.68,
+    "pvp_live": 0.69,
     "lastRend": 1.3,
     "lastRendDate": "30/11/2026"
   },
@@ -911,7 +911,7 @@
     "dy": 9.2,
     "lastDiv": 0.09,
     "divDate": "2025-05-20",
-    "pvp_live": 0.61,
+    "pvp_live": 0.65,
     "lastRend": 0.95,
     "lastRendDate": "30/11/2026"
   },
@@ -919,7 +919,7 @@
     "seg": "LOG",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.79,
+    "pvp_live": 0.81,
     "lastRend": 0.8,
     "lastRendDate": "04/12/2026"
   },
@@ -927,7 +927,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.7,
+    "pvp_live": 0.68,
     "lastRend": 0.6,
     "lastRendDate": "30/11/2026"
   },
@@ -938,7 +938,7 @@
   },
   "ARCT11": {
     "seg": "HYB",
-    "pvp_live": 0.67,
+    "pvp_live": 0.69,
     "lastRend": 0.95,
     "lastRendDate": "14/12/2026"
   },
@@ -952,7 +952,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.77,
+    "pvp_live": 0.83,
     "lastRend": 0.75,
     "lastRendDate": "30/11/2026"
   },
@@ -974,7 +974,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.89,
+    "pvp_live": 0.91,
     "lastRend": 1.2,
     "lastRendDate": "30/11/2026"
   },
@@ -982,7 +982,7 @@
     "seg": "LJ",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.72,
+    "pvp_live": 0.73,
     "lastRend": 0.068,
     "lastRendDate": "30/11/2026"
   },
@@ -996,7 +996,7 @@
     "seg": "LOG",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.78,
+    "pvp_live": 0.8,
     "lastRend": 1.0,
     "lastRendDate": "08/12/2026"
   },
@@ -1004,7 +1004,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.56,
+    "pvp_live": 0.55,
     "lastRend": 0.44,
     "lastRendDate": "30/11/2026"
   },
@@ -1016,7 +1016,7 @@
     "dy": 10.4,
     "lastDiv": 0.68,
     "divDate": "2025-05-20",
-    "pvp_live": 0.38,
+    "pvp_live": 0.39,
     "lastRend": 0.045,
     "lastRendDate": "30/11/2026"
   },
@@ -1032,7 +1032,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.78,
+    "pvp_live": 0.84,
     "lastRend": 1.05,
     "lastRendDate": "30/11/2026"
   },
@@ -1050,7 +1050,7 @@
     "dy": 13.2,
     "lastDiv": 1.04,
     "divDate": "2025-05-15",
-    "pvp_live": 0.58,
+    "pvp_live": 0.59,
     "lastRend": 0.63,
     "lastRendDate": "30/11/2026"
   },
@@ -1058,7 +1058,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.67,
+    "pvp_live": 0.69,
     "lastRend": 0.95,
     "lastRendDate": "14/12/2026"
   },
@@ -1066,7 +1066,7 @@
     "seg": "LOG",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.87,
+    "pvp_live": 0.91,
     "lastRend": 0.11,
     "lastRendDate": "30/11/2026"
   },
@@ -1086,13 +1086,13 @@
     "seg": "LOG",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.84,
+    "pvp_live": 0.85,
     "lastRend": 0.86,
     "lastRendDate": "30/11/2026"
   },
   "QAGR11": {
     "seg": "HYB",
-    "pvp_live": 0.91,
+    "pvp_live": 0.9,
     "lastRend": 0.68,
     "lastRendDate": "30/11/2026"
   },
@@ -1100,7 +1100,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.85,
+    "pvp_live": 0.83,
     "lastRend": 0.106,
     "lastRendDate": "30/11/2026"
   },
@@ -1108,7 +1108,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.8,
+    "pvp_live": 0.83,
     "lastRend": 0.08,
     "lastRendDate": "30/11/2026"
   },
@@ -1116,7 +1116,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.51,
+    "pvp_live": 0.53,
     "lastRend": 0.08,
     "lastRendDate": "30/11/2026"
   },
@@ -1124,13 +1124,13 @@
     "seg": "RES",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.76,
+    "pvp_live": 0.78,
     "lastRend": 0.094,
     "lastRendDate": "30/11/2026"
   },
   "NSLU11": {
     "seg": "HYB",
-    "pvp_live": 0.75,
+    "pvp_live": 0.73,
     "lastRend": 1.81,
     "lastRendDate": "30/11/2026"
   },
@@ -1146,7 +1146,7 @@
     "seg": "LJ",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.57,
+    "pvp_live": 0.59,
     "lastRend": 0.45,
     "lastRendDate": "11/12/2026"
   },
@@ -1172,7 +1172,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.8,
+    "pvp_live": 0.81,
     "lastRend": 0.07,
     "lastRendDate": "30/11/2026"
   },
@@ -1184,7 +1184,7 @@
   },
   "AIEC11": {
     "seg": "HYB",
-    "pvp_live": 0.95,
+    "pvp_live": 0.97,
     "lastRend": 0.38,
     "lastRendDate": "30/11/2026"
   },
@@ -1196,7 +1196,7 @@
     "dy": 9.0,
     "lastDiv": 0.78,
     "divDate": "2025-05-15",
-    "pvp_live": 0.85,
+    "pvp_live": 0.84,
     "lastRend": 0.1,
     "lastRendDate": "30/11/2026"
   },
@@ -1204,7 +1204,7 @@
     "seg": "RES",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.63,
+    "pvp_live": 0.64,
     "lastRend": 0.115,
     "lastRendDate": "30/11/2026"
   },
@@ -1236,7 +1236,7 @@
   },
   "GRUL11": {
     "seg": "HYB",
-    "pvp_live": 0.78,
+    "pvp_live": 0.81,
     "lastRend": 0.08,
     "lastRendDate": "30/11/2026"
   },
@@ -1252,7 +1252,7 @@
   },
   "RBHG11": {
     "seg": "HYB",
-    "pvp_live": 0.64,
+    "pvp_live": 0.67,
     "lastRend": 0.75,
     "lastRendDate": "30/11/2026"
   },
@@ -1283,7 +1283,7 @@
     "seg": "CRI",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.74,
+    "pvp_live": 0.76,
     "lastRend": 0.95,
     "lastRendDate": "30/11/2026"
   },
@@ -1307,7 +1307,7 @@
     "dy": 13.8,
     "lastDiv": 0.11,
     "divDate": "2025-05-15",
-    "pvp_live": 0.5,
+    "pvp_live": 0.51,
     "lastRend": 0.075,
     "lastRendDate": "30/11/2026"
   },
@@ -1321,7 +1321,7 @@
     "seg": "HYB",
     "vpMonth": "06/2025",
     "dyMonth": "06/2025",
-    "pvp_live": 0.26,
+    "pvp_live": 0.27,
     "lastRend": 0.3,
     "lastRendDate": "30/11/2026"
   },
@@ -1333,7 +1333,7 @@
     "dy": 13.4,
     "lastDiv": 0.11,
     "divDate": "2025-05-20",
-    "pvp_live": 0.16,
+    "pvp_live": 0.17,
     "lastRend": 0.3,
     "lastRendDate": "30/11/2026"
   },
@@ -1345,7 +1345,7 @@
   },
   "RBFF11": {
     "seg": "HYB",
-    "pvp_live": 0.73,
+    "pvp_live": 0.75,
     "lastRend": 0.108,
     "lastRendDate": "30/11/2026"
   },
@@ -1357,13 +1357,13 @@
   },
   "VCRI11": {
     "seg": "HYB",
-    "pvp_live": 0.69,
+    "pvp_live": 0.68,
     "lastRend": 0.09,
     "lastRendDate": "30/11/2026"
   },
   "NCHB11": {
     "seg": "HYB",
-    "pvp_live": 0.7,
+    "pvp_live": 0.69,
     "lastRend": 0.1,
     "lastRendDate": "07/12/2026"
   },
@@ -1387,7 +1387,7 @@
   },
   "BLMG11": {
     "seg": "HYB",
-    "pvp_live": 0.57,
+    "pvp_live": 0.56,
     "lastRend": 0.39,
     "lastRendDate": "07/12/2026"
   },
@@ -1402,7 +1402,7 @@
   },
   "XPPR11": {
     "seg": "HYB",
-    "pvp_live": 0.9,
+    "pvp_live": 0.85,
     "lastRend": 0.07,
     "lastRendDate": "30/12/2024"
   },
@@ -1434,7 +1434,7 @@
   },
   "ZAVI11": {
     "seg": "HYB",
-    "pvp_live": 0.62,
+    "pvp_live": 0.61,
     "lastRend": 0.11,
     "lastRendDate": "30/11/2026"
   },
@@ -1446,13 +1446,13 @@
   },
   "SPTW11": {
     "seg": "HYB",
-    "pvp_live": 0.4,
+    "pvp_live": 0.39,
     "lastRend": 0.45,
     "lastRendDate": "30/09/2026"
   },
   "IBCR11": {
     "seg": "HYB",
-    "pvp_live": 0.39,
+    "pvp_live": 0.4,
     "lastRend": 0.85,
     "lastRendDate": "09/12/2026"
   },
@@ -1464,7 +1464,7 @@
   },
   "CARE11": {
     "seg": "HYB",
-    "pvp_live": 0.17
+    "pvp_live": 0.18
   },
   "VIFI11": {
     "seg": "HYB",
@@ -1477,7 +1477,7 @@
   },
   "VIUR11": {
     "seg": "HYB",
-    "pvp_live": 0.64,
+    "pvp_live": 0.63,
     "lastRend": 0.26294411,
     "lastRendDate": "08/04/2026"
   },
@@ -1501,7 +1501,7 @@
   },
   "ABCP11": {
     "seg": "HYB",
-    "pvp_live": 0.62,
+    "pvp_live": 0.64,
     "lastRend": 0.55,
     "lastRendDate": "30/11/2026"
   },
